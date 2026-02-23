@@ -1,0 +1,23 @@
+# Compiled Java files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# Environment files
+.env
+
+# Build output 
+out/
+bin/
+
+# folder structure
+folder-structure.txt
